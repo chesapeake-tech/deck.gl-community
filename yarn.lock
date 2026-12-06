@@ -841,6 +841,23 @@ __metadata:
   languageName: unknown
   linkType: soft
 
+"@deck.gl-community/example-temporal-upscale@workspace:examples/experimental/temporal-upscale":
+  version: 0.0.0-use.local
+  resolution: "@deck.gl-community/example-temporal-upscale@workspace:examples/experimental/temporal-upscale"
+  dependencies:
+    "@deck.gl-community/experimental": "workspace:*"
+    "@deck.gl/core": "npm:10.0.0-alpha.3"
+    "@deck.gl/extensions": "npm:10.0.0-alpha.3"
+    "@deck.gl/geo-layers": "npm:10.0.0-alpha.3"
+    "@deck.gl/layers": "npm:10.0.0-alpha.3"
+    "@deck.gl/mesh-layers": "npm:10.0.0-alpha.3"
+    "@luma.gl/core": "npm:^10.0.0"
+    "@luma.gl/engine": "npm:^10.0.0"
+    "@luma.gl/shaders": "npm:^10.0.0"
+    vite: "npm:^7.3.1"
+  languageName: unknown
+  linkType: soft
+
 "@deck.gl-community/example-volumetric-video@workspace:examples/layers/volumetric-video":
   version: 0.0.0-use.local
   resolution: "@deck.gl-community/example-volumetric-video@workspace:examples/layers/volumetric-video"

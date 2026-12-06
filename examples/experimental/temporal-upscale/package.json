@@ -1,0 +1,23 @@
+{
+  "name": "@deck.gl-community/example-temporal-upscale",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "start-local": "vite --config ./vite.config.mjs"
+  },
+  "dependencies": {
+    "@deck.gl-community/experimental": "workspace:*",
+    "@deck.gl/core": "10.0.0-alpha.3",
+    "@deck.gl/extensions": "10.0.0-alpha.3",
+    "@deck.gl/geo-layers": "10.0.0-alpha.3",
+    "@deck.gl/layers": "10.0.0-alpha.3",
+    "@deck.gl/mesh-layers": "10.0.0-alpha.3",
+    "@luma.gl/core": "^10.0.0",
+    "@luma.gl/engine": "^10.0.0",
+    "@luma.gl/shaders": "^10.0.0"
+  },
+  "devDependencies": {
+    "vite": "^7.3.1"
+  }
+}
